@@ -1,0 +1,32 @@
+[
+  {
+    "type": "ingreso",
+    "amount": 15000.0,
+    "description": "mis ganancias",
+    "created_at": "2026-01-09T17:57:53"
+  },
+  {
+    "type": "ingreso",
+    "amount": 15000000.0,
+    "description": "esto fue lo que ingresó",
+    "created_at": "2026-01-09T18:02:59"
+  },
+  {
+    "type": "gasto",
+    "amount": 12000000.0,
+    "description": "gasto entre arriendo, servicios y comida",
+    "created_at": "2026-01-09T18:04:00"
+  },
+  {
+    "type": "ingreso",
+    "amount": 90.0,
+    "description": "este fue mi pago de mes",
+    "created_at": "2026-01-09T18:07:49"
+  },
+  {
+    "type": "gasto",
+    "amount": 25.0,
+    "description": "pague la pension",
+    "created_at": "2026-01-09T18:08:26"
+  }
+]
